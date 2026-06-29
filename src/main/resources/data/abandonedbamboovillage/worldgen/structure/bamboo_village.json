@@ -1,0 +1,7 @@
+{
+  "type": "abandonedbamboovillage:bamboo_village",
+  "biomes": "#minecraft:is_jungle",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin"
+}
